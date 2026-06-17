@@ -1,0 +1,16 @@
+@import "tailwindcss";
+/* Menghapus latar abu-abu bawaan Leaflet */
+.leaflet-container {
+  background: transparent !important;
+  font-family: inherit;
+}
+
+/* Mempercantik kotak Tooltip */
+.custom-tooltip {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1) !important;
+  color: #1e293b !important;
+  padding: 10px !important;
+}
